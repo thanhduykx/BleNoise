@@ -59,3 +59,11 @@ không cần Xcode, nhưng ít tùy biến hơn app này.
 
 Đừng dùng để phá sóng người khác. Ở Việt Nam, gây nhiễu có hại là hành vi bị quản lý;
 thiết bị bay/drone, Wi-Fi quán, camera an ninh có thể bị ảnh hưởng.
+
+
+<!-- thanhduykx-authorship -->
+## Authorship & Copyright
+
+**Thanh Duy-Steve Author** · [@thanhduykx](https://github.com/thanhduykx)
+
+Attribution and copyright information for original contributions is available in [AUTHORSHIP.md](AUTHORSHIP.md).
